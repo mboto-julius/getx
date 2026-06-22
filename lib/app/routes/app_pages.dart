@@ -1,4 +1,6 @@
 import 'package:get/get.dart';
+import 'package:getx/app/bindings/cart_binding.dart';
+import 'package:getx/app/bindings/product_binding.dart';
 import 'package:getx/app/modules/cart/views/cart_view.dart';
 import 'package:getx/app/modules/product/views/checkout_view.dart';
 import 'package:getx/app/modules/product/views/product_details.dart';
@@ -11,10 +13,12 @@ class AppPages {
     GetPage(
       name: AppRoutes.product,
       page: () => ProductView(),
+      binding: ProductBinding(),
     ),
     GetPage(
       name: AppRoutes.productDetails,
       page: () => ProductDetails(),
+      binding: CartBinding(),
     ),
     GetPage(name: AppRoutes.cart, page: () => CartView()),
     GetPage(
