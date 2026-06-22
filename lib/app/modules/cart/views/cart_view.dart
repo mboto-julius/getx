@@ -31,8 +31,23 @@ class CartView extends StatelessWidget {
                       icon: Icon(
                         Icons.remove_circle_outline,
                       ),
-                      onPressed: () => cartController
-                          .removeFromCart(item),
+                      onPressed: () {
+                        Get.defaultDialog(
+                          title: "Remove Item",
+                          middleText:
+                              "Are you sure you want to remove ${item.name} from the cart?",
+                          textConfirm: "Yes",
+                          textCancel: "No",
+                          confirmTextColor: Colors.white,
+                          onConfirm: () {
+                            cartController.removeFromCart(
+                              item,
+                            );
+                            Get.back();
+                          },
+                          onCancel: () {},
+                        );
+                      },
                     ),
                   );
                 },

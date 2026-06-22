@@ -43,10 +43,46 @@ class ProductDetails extends StatelessWidget {
                 cartController.addToCart(product);
                 Get.snackbar(
                   'Added to Cart',
-                  '${product.name} added to your cart',
+                  '${product.name} has been added to your cart',
+                  snackPosition: SnackPosition.BOTTOM,
+                  duration: Duration(seconds: 2),
+                  backgroundColor: Colors.green,
+                  colorText: Colors.white,
                 );
               },
               child: Text('Add to Cart'),
+            ),
+            ElevatedButton(
+              onPressed: () {
+                Get.bottomSheet(
+                  Container(
+                    color: Colors.white,
+                    child: Wrap(
+                      children: <Widget>[
+                        ListTile(
+                          leading: Icon(
+                            Icons.shopping_cart,
+                          ),
+                          title: Text('View Cart'),
+                          onTap: () {
+                            Get.toNamed('/cart');
+                          },
+                        ),
+                        ListTile(
+                          leading: Icon(Icons.payment),
+                          title: Text(
+                            'Proceed to Checkout',
+                          ),
+                          onTap: () {
+                            Get.toNamed('/checkout');
+                          },
+                        ),
+                      ],
+                    ),
+                  ),
+                );
+              },
+              child: Text('More Actions'),
             ),
           ],
         ),
