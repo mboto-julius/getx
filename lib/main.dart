@@ -1,8 +1,10 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
+import 'package:getx/app/modules/cart/controllers/cart_controller.dart';
 import 'package:getx/app/routes/app_pages.dart';
 
 void main() {
+  Get.put(CartController());
   runApp(const MyApp());
 }
 
