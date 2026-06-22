@@ -1,11 +1,13 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
-import 'package:getx/app/modules/cart/controllers/cart_controller.dart';
+import 'package:get_storage/get_storage.dart';
 import 'package:getx/app/routes/app_pages.dart';
+import 'package:getx/app/services/cart_service.dart';
 
-void main() {
-  Get.put(CartController());
-  runApp(const MyApp());
+void main() async {
+  await GetStorage.init();
+  Get.put(CartService());
+  runApp(MyApp());
 }
 
 class MyApp extends StatelessWidget {
