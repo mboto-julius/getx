@@ -23,7 +23,7 @@ class CartView extends StatelessWidget {
                   final item =
                       cartController.cartItems[index];
                   return ListTile(
-                    title: Text(item.name),
+                    title: Text(item.title),
                     subtitle: Text(
                       '\$${item.price.toString()}',
                     ),
@@ -35,7 +35,7 @@ class CartView extends StatelessWidget {
                         Get.defaultDialog(
                           title: "Remove Item",
                           middleText:
-                              "Are you sure you want to remove ${item.name} from the cart?",
+                              "Are you sure you want to remove ${item.title} from the cart?",
                           textConfirm: "Yes",
                           textCancel: "No",
                           confirmTextColor: Colors.white,

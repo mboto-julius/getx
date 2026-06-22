@@ -29,7 +29,7 @@ class ProductDetails extends StatelessWidget {
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
             Text(
-              product.name,
+              product.title,
               style: TextStyle(fontSize: 24),
             ),
             SizedBox(height: 10),
@@ -43,7 +43,7 @@ class ProductDetails extends StatelessWidget {
                 cartController.addToCart(product);
                 Get.snackbar(
                   'Added to Cart',
-                  '${product.name} has been added to your cart',
+                  '${product.title} has been added to your cart',
                   snackPosition: SnackPosition.BOTTOM,
                   duration: Duration(seconds: 2),
                   backgroundColor: Colors.green,
