@@ -1,5 +1,6 @@
 import 'package:get/get.dart';
 import 'package:getx/app/modules/cart/views/cart_view.dart';
+import 'package:getx/app/modules/product/views/checkout_view.dart';
 import 'package:getx/app/modules/product/views/product_details.dart';
 import 'package:getx/app/modules/product/views/product_view.dart';
 
@@ -16,5 +17,9 @@ class AppPages {
       page: () => ProductDetails(),
     ),
     GetPage(name: AppRoutes.cart, page: () => CartView()),
+    GetPage(
+      name: AppRoutes.checkout,
+      page: () => CheckoutView(),
+    ),
   ];
 }
