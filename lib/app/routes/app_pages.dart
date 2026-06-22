@@ -1,0 +1,18 @@
+import 'package:get/get.dart';
+import 'package:getx/app/modules/product/views/product_details.dart';
+import 'package:getx/app/modules/product/views/product_view.dart';
+
+part 'app_routes.dart';
+
+class AppPages {
+  static final routes = [
+    GetPage(
+      name: AppRoutes.product,
+      page: () => ProductView(),
+    ),
+    GetPage(
+      name: AppRoutes.productDetails,
+      page: () => ProductDetails(),
+    ),
+  ];
+}
